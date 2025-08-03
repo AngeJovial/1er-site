@@ -1,0 +1,15 @@
+/*Style specifique au sommaire*/
+h1{
+    font-size: 2em;/*taille du titre principale*/
+    margin-bottom: 0.5em;
+}
+
+
+
+.section-link:hover{
+    background-color: black;
+}
+
+h3{
+    text-decoration: Blink;
+}

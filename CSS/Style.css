@@ -1,0 +1,65 @@
+/*Les regles communes a toutes les pages.*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+    padding: 0;
+    background-color: #f4f4f4; /*couleur de fond pour toutes le pages*/
+    color: #333; /*couleur de texte par defaut*/
+    position: relative;
+    z-index: 1;
+    background-image: url(../Mes_ressources/Divers_sport.jpg);
+}
+
+header{
+    background-color: #333;/*couleur de fond de l'en-tete*/
+    color: #f4f4f4;/*couleur de texte de l'en-tete*/
+    padding: 1em 0;
+    text-align: center;
+}
+
+main{
+    padding: 20px;
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li{
+    display: inline;
+    margin: 0 10px;
+}
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+a{
+    color: blue;/*couleur des liens*/
+    text-decoration: underline;
+}
+
+section{
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.clignote{ /* Applicatoin d'une animation nomme Clignoter*/
+    animation: clignoter 1s infinite;
+}
+@keyframes clignoter {
+    0% {opacity: 1; color: green;} /* quand transparence = 0, le texte est invisible et in inversement quand il est = 1.*/
+    50% {opacity: 0; color: red;}
+    100% {opacity: 1; color: yellow;}
+}
